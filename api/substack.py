@@ -11,8 +11,8 @@ from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
 
-FEED_URL = 'https://quietalchemywloren.substack.com/feed'
-POST_HOST = 'quietalchemywloren.substack.com'
+FEED_URL = 'https://lorenstillunfolding.substack.com/feed'
+POST_HOST = 'lorenstillunfolding.substack.com'
 IMAGE_HOSTS = {'substackcdn.com', 'substack-post-media.s3.amazonaws.com'}
 MAX_FEED_BYTES = 2 * 1024 * 1024
 

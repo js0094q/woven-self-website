@@ -11,7 +11,7 @@
         && !url.username && !url.password && (!url.port || url.port === '443');
     } catch { return false; }
   };
-  const postHosts = ['quietalchemywloren.substack.com'];
+  const postHosts = ['lorenstillunfolding.substack.com'];
   const imageHosts = ['substackcdn.com', 'substack-post-media.s3.amazonaws.com'];
   const dateFormat = new Intl.DateTimeFormat('en-US', {
     month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York',

@@ -17,7 +17,7 @@ api = importlib.util.module_from_spec(SPEC)
 
 def item(slug, date, image="", extra="", title="A &amp; B"):
     return f"""<item><title>{title}</title>
-    <link>https://quietalchemywloren.substack.com/p/{slug}</link>
+    <link>https://lorenstillunfolding.substack.com/p/{slug}</link>
     <pubDate>{date}</pubDate><description><![CDATA[<p>Words &#8217; more</p>]]></description>
     {image}{extra}</item>"""
 
@@ -63,7 +63,7 @@ class SubstackTests(unittest.TestCase):
     def test_invalid_links_dates_and_images_are_not_published(self):
         posts = api.parse_feed(feed(
             item('bad', 'Wed, 11 Nov 2026 01:41:25 GMT').replace(
-                'https://quietalchemywloren.substack.com/p/bad', 'javascript:alert(1)'),
+                'https://lorenstillunfolding.substack.com/p/bad', 'javascript:alert(1)'),
             item('bad-date', 'invalid'),
             item('safe', 'Sat, 31 Oct 2026 05:35:18 GMT',
                  '<enclosure type="image/jpeg" url="https://substackcdn.com.evil.test/image.jpg"/>'),
